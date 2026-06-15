@@ -1,0 +1,71 @@
+{
+  "siteId": "home-based-writing-assistance-tools",
+  "generatedAt": "2026-06-12T16:23:58.150367",
+  "categories": [
+    "beginner-home-based-writing-assistance-tools",
+    "advanced-home-based-writing-assistance-tools",
+    "tips-home-based-writing-assistance-tools",
+    "history-home-based-writing-assistance-tools",
+    "trending-home-based-writing-assistance-tools",
+    "tutorials-home-based-writing-assistance-tools"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-home-based-writing-assistance-tools",
+      "category_name": "Beginner Home-Based Writing Assistance Tools"
+    },
+    {
+      "category_slug": "advanced-home-based-writing-assistance-tools",
+      "category_name": "Advanced Home-Based Writing Assistance Tools"
+    },
+    {
+      "category_slug": "tips-home-based-writing-assistance-tools",
+      "category_name": "Home-Based Writing Assistance Tools Tips"
+    },
+    {
+      "category_slug": "history-home-based-writing-assistance-tools",
+      "category_name": "Home-Based Writing Assistance Tools History"
+    },
+    {
+      "category_slug": "trending-home-based-writing-assistance-tools",
+      "category_name": "Trending Home-Based Writing Assistance Tools"
+    },
+    {
+      "category_slug": "tutorials-home-based-writing-assistance-tools",
+      "category_name": "Home-Based Writing Assistance Tools Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "home-based-writing-assistance-tools",
+    "color_scheme": {
+      "name": "Forest Green",
+      "primary": "#166534",
+      "secondary": "#22c55e",
+      "accent": "#86efac",
+      "background": "#f0fdf4",
+      "text": "#14532d",
+      "light": "#dcfce7"
+    },
+    "font": {
+      "name": "Poppins",
+      "family": "'Poppins', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');"
+    },
+    "layout": "sidebar-right",
+    "border_radius": "8px",
+    "box_shadow": "0 1px 3px rgba(0,0,0,0.1)",
+    "article_card_style": "masonry",
+    "header_style": "minimal",
+    "footer_style": "simple",
+    "modules": [
+      "recent-comments",
+      "popular-tags",
+      "trending-articles",
+      "social-links",
+      "featured-section"
+    ],
+    "site_title": "Home-Based Writing Assistance Tools Central",
+    "articles_per_row": 3
+  }
+}
